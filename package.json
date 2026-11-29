@@ -1,0 +1,28 @@
+{
+  "name": "ethnicbite",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix ethnicbite-backend\" \"npm run dev --prefix ethnicbite-frontend\"",
+    "install-all": "npm install --prefix ethnicbite-backend && npm install --prefix ethnicbite-frontend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thapaasmi333-cyber/EthnicBite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thapaasmi333-cyber/EthnicBite/issues"
+  },
+  "homepage": "https://github.com/thapaasmi333-cyber/EthnicBite#readme",
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
